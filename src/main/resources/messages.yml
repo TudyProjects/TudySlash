@@ -1,0 +1,15 @@
+# TudySlash Mesaj Yapılandırması
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  no-permission:
+    type: CHAT
+    text: "<gray>Bu komutu kullanmak için yetkin yok.</gray>"
+
+  command-blocked:
+    type: ACTIONBAR
+    text: "<gray>Bilinmeyen veya erişimin olmayan bir komut girdin.</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudySlash yapılandırması yenilendi ve komut listesi güncellendi.</gray>"

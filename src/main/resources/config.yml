@@ -1,0 +1,115 @@
+# TudySlash Yapılandırması
+# Oyuncular "/" yazdığında SADECE aşağıdaki listedeki komutlar otomatik tamamlamada görünür.
+# "tudyslash.bypass" yetkisine sahip yetkililer ve OP'ler tüm komutları görmeye devam eder.
+
+bypass-permission: "tudyslash.bypass"
+block-unlisted-commands: true
+
+allowed-commands:
+  # TudySettings
+  - ayarlar
+  - menu
+  - tudysettings
+  # TudyHomes
+  - evler
+  - homes
+  - ev
+  - home
+  - sethome
+  - evayarla
+  - delhome
+  - evsil
+  # TudyFriends
+  - arkadas
+  - arkadaslar
+  - friend
+  - friends
+  # TudyStatistic & TudyLeaderboard
+  - stats
+  - istatistik
+  - istatistikler
+  - siralama
+  - leaderboard
+  - lb
+  - baltop
+  - zenginler
+  - paratop
+  # TudyPing
+  - ping
+  # TudyWorth & Ekonomi
+  - worth
+  - deger
+  - worthtoggle
+  - degerac
+  - degerkapat
+  - para
+  - bakiye
+  - bal
+  - balance
+  - pay
+  - paragonder
+  # TudyShard
+  - shard
+  - shards
+  - shardshop
+  - shardmarket
+  # TudyNV
+  - nv
+  - gecegorusu
+  # TudyMenus
+  - rules
+  - kurallar
+  - help
+  - yardim
+  - yardım
+  - discord
+  - ranks
+  - vip
+  - vipbilgi
+  - rutbe
+  - website
+  - magaza
+  - store
+  # TudyChat
+  - mentiontoggle
+  - bahsetme
+  # TudyAuction, TudyOrder, TudyBounty, TudySell
+  - ah
+  - ihale
+  - auction
+  - order
+  - siparis
+  - orders
+  - bounty
+  - bounties
+  - odul
+  - oduller
+  - sell
+  - satis
+  - sat
+  - satisgecmisi
+  - hepsinisat
+  # Temel Oyuncu Komutları & TudyTpa & TudyRTP
+  - spawn
+  - tpa
+  - tpahere
+  - tpaccept
+  - tpyes
+  - tpdeny
+  - tpcancel
+  - tptoggle
+  - tpauto
+  - msg
+  - r
+  - rtp
+  - wild
+  - rastgele
+  - tpr
+  - skin
+  - sb
+
+# Otomatik Güncelleme (GitHub Releases)
+auto-update: false
+update-checker:
+  enabled: true
+  github-repo: "TudyProjects/TudySlash"
