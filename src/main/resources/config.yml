@@ -1,4 +1,7 @@
 # TudySlash Yapılandırması
+# Language: en (English) | tr (Türkçe)
+locale: en
+
 # Oyuncular "/" yazdığında SADECE aşağıdaki listedeki komutlar otomatik tamamlamada görünür.
 # "tudyslash.bypass" yetkisine sahip yetkililer ve OP'ler tüm komutları görmeye devam eder.
 
@@ -53,9 +56,12 @@ allowed-commands:
   - shards
   - shardshop
   - shardmarket
-  # TudyNV
+  # TudyNV & TudyFastCrystal
   - nv
   - gecegorusu
+  - fastcrystal
+  - fc
+  - hizlikristal
   # TudyMenus
   - rules
   - kurallar
@@ -70,9 +76,15 @@ allowed-commands:
   - website
   - magaza
   - store
-  # TudyChat
+  # TudyChat & TudyBlock
   - mentiontoggle
   - bahsetme
+  - block
+  - engelle
+  - ignore
+  - sustur
+  - unblock
+  - engelkaldir
   # TudyAuction, TudyOrder, TudyBounty, TudySell
   - ah
   - ihale

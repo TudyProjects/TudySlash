@@ -1,0 +1,15 @@
+# TudySlash Messages (English)
+# type: CHAT | ACTIONBAR | TITLE
+
+messages:
+  no-permission:
+    type: CHAT
+    text: "<gray>You do not have permission to use this command.</gray>"
+
+  command-blocked:
+    type: ACTIONBAR
+    text: "<gray>You cannot use this command.</gray>"
+
+  reloaded:
+    type: CHAT
+    text: "<gray>TudySlash command whitelist and messages reloaded.</gray>"
